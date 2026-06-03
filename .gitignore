@@ -1,0 +1,8 @@
+# Personal configs - do not commit your own saved setups
+antibliv_configs.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
